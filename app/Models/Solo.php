@@ -3,9 +3,11 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Factories\HasFactory;
 
 class Solo extends Model
 {
+    use HasFactory;
     protected $table = 'solo';
 
     protected $fillable = [

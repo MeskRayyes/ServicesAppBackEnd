@@ -22,7 +22,7 @@ class User extends Authenticatable
 
     protected $hidden = [
         'password',
-        'remember_token',  
+        'remember_token',
     ];
 
     // Relations
@@ -35,4 +35,5 @@ class User extends Authenticatable
     {
         return $this->hasOne(Company::class);
     }
+    public function applications() { return $this->hasMany(ApplyService::class); }
 }

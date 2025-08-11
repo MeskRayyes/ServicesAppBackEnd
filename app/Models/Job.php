@@ -42,4 +42,11 @@ class Job extends Model
     {
         return $this->hasMany(JobSkill::class);
     }
+public function invitations()
+{
+    return $this->hasMany(Invitation::class);
+}
+
+
+ public function applications() { return $this->hasMany(ApplyService::class); }
 }

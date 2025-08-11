@@ -22,10 +22,16 @@ class DatabaseSeeder extends Seeder
     //         'email' => 'test@example.com',
     //     ]);
 
+
     $this->call([
         UserSeeder::class,
         JobSeeder::class,
         ApplyServiceSeeder ::class,
+         InvitationSeeder::class,
+         JobSkillSeeder::class,
+         SoloSeeder::class,
+        CompanySeeder::class,
+        JobQuestionSeeder::class,
     ]);
 }
 }

@@ -10,6 +10,7 @@ use Illuminate\Foundation\Testing\RefreshDatabase;
 
 class ApplyServiceTest extends TestCase
 {
+
     use RefreshDatabase;
 
     public function test_provider_can_apply_to_job()

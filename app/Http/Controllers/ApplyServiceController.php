@@ -11,7 +11,6 @@ class ApplyServiceController extends Controller
     {
         $user = $request->user();
 
-        // Ensure only providers (solo/company) can apply
         if ($user->user_role !== 'provider' || !in_array($user->account_type, ['solo', 'company'])) {
             return response()->json(['message' => 'Only providers can apply for jobs.'], 403);
         }
@@ -21,7 +20,7 @@ class ApplyServiceController extends Controller
             return response()->json(['message' => 'You have already applied.'], 409);
         }
 
-        // Validate request
+
         $request->validate([
             'answers' => 'required|array|min:1',
         ]);
